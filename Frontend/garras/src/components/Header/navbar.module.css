@@ -1,0 +1,26 @@
+.navbar {
+  display: flex;
+  gap: 24px;
+  background: #222e3c;
+  padding: 12px 32px;
+  justify-content: center;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.08rem;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav a:hover {
+  background: #31405a;
+  color: #7fc3f4;
+}
+
+.active {
+  background: #31405a;
+  color: #fff;
+}

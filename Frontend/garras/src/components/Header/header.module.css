@@ -1,0 +1,24 @@
+/* Estilos para el header */
+.header {
+  display: flex;
+  align-items: center;
+  background: #30435e;
+  padding: 18px 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  gap: 18px;
+}
+
+.logo {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #007bff;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
